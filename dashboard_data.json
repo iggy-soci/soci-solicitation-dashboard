@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30 04:01 UTC",
+  "generated_at": "2026-11-30 15:59 UTC",
   "areas": [
     {
       "name": "Reporting Suite",
@@ -20569,7 +20569,7 @@
       "name": "",
       "account": "Oasis Senior Advisors ",
       "date": "2026-07-08",
-      "user_level": "Unknown",
+      "user_level": "Manager",
       "age_days": 145,
       "sla": "red",
       "area": "Social"
@@ -23118,11 +23118,11 @@
   ],
   "level_counts": {
     "Administrator": 176,
-    "Manager": 1911,
+    "Manager": 1912,
     "User": 0
   },
   "level_counts_extra": {
-    "Unknown": 3
+    "Unknown": 2
   },
   "sla_counts": {
     "green": 20,
