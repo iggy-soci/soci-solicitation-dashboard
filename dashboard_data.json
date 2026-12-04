@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 05:28 UTC",
+  "generated_at": "2026-12-04 14:03 UTC",
   "areas": [
     {
       "name": "Reporting Suite",
@@ -54,14 +54,14 @@
     "Reporting Suite": {
       "guide_id": "rILFx33CEJlliM0_2euuyYzqhFY",
       "views_12mo": 0,
-      "responses_12mo": 83,
-      "interested": 83
+      "responses_12mo": 82,
+      "interested": 82
     },
     "Reviews (Reputation)": {
       "guide_id": "rWD9ymPqN237cB2qoFYy_xlxzes",
       "views_12mo": 0,
-      "responses_12mo": 288,
-      "interested": 288
+      "responses_12mo": 290,
+      "interested": 290
     },
     "Pages": {
       "guide_id": "YVLt4_RhtGetk67ELpMgfSCKUw0",
@@ -78,8 +78,8 @@
     "Social": {
       "guide_id": "9rXIUYUOHKuy43Tu_rCLut1I9Zg",
       "views_12mo": 0,
-      "responses_12mo": 600,
-      "interested": 600
+      "responses_12mo": 601,
+      "interested": 601
     },
     "Genius Social": {
       "guide_id": "zu1Vo9RS6s9O0bDjJWZ9UjgUyQk",
@@ -96,8 +96,8 @@
     "Genius Reviews": {
       "guide_id": "F11OvjUGYBIYfaucPWxJ887o804",
       "views_12mo": 0,
-      "responses_12mo": 438,
-      "interested": 438
+      "responses_12mo": 439,
+      "interested": 439
     },
     "Listings": {
       "guide_id": "jbgxmMUtN9G_4alojMhPxt254Pw",
@@ -114,8 +114,8 @@
     "AskGenius": {
       "guide_id": "l-ZJYMIkDkhjpkwtywaE2SJFraU",
       "views_12mo": 0,
-      "responses_12mo": 184,
-      "interested": 184
+      "responses_12mo": 185,
+      "interested": 185
     },
     "Engagements": {
       "guide_id": "_7D7DtErXXUl_I2oBeIxoDvSDk8",
@@ -125,6 +125,61 @@
     }
   },
   "contacts": [
+    {
+      "visitor": "1014146",
+      "email": "barringtonil@hlcmail.com",
+      "name": "",
+      "account": "Huntington Learning Centers ",
+      "date": "2026-12-04",
+      "user_level": "Manager",
+      "age_days": 0,
+      "sla": "green",
+      "area": "Social"
+    },
+    {
+      "visitor": "71365",
+      "email": "sambo.tran@gmail.com",
+      "name": "",
+      "account": "Regal Nails Salon & Spa ",
+      "date": "2026-12-03",
+      "user_level": "Administrator",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Reviews (Reputation)"
+    },
+    {
+      "visitor": "48946",
+      "email": "jack.hart@anytimefitness.com",
+      "name": "",
+      "account": "Anytime Fitness NA ",
+      "date": "2026-12-03",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Reviews (Reputation)"
+    },
+    {
+      "visitor": "1211545",
+      "email": "joanna.siegel@eatnaya.com",
+      "name": "",
+      "account": "NAYA | Olo Sync Management",
+      "date": "2026-12-03",
+      "user_level": "Administrator",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Genius Reviews"
+    },
+    {
+      "visitor": "1313861",
+      "email": "axsanim@LKQCORP.com",
+      "name": "",
+      "account": "LKQ Corporation",
+      "date": "2026-12-03",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "AskGenius"
+    },
     {
       "visitor": "1313861",
       "email": "axsanim@LKQCORP.com",
@@ -23202,34 +23257,23 @@
       "age_days": 364,
       "sla": "red",
       "area": "Reporting Suite"
-    },
-    {
-      "visitor": "993647",
-      "email": "erin@wrdc.net",
-      "name": "",
-      "account": "Oak Hill Management",
-      "date": "2025-12-03",
-      "user_level": "Administrator",
-      "age_days": 366,
-      "sla": "red",
-      "area": "Reporting Suite"
     }
   ],
   "level_counts": {
-    "Administrator": 175,
-    "Manager": 1918,
+    "Administrator": 176,
+    "Manager": 1921,
     "User": 0
   },
   "level_counts_extra": {
     "Unknown": 6
   },
   "sla_counts": {
-    "green": 15,
+    "green": 20,
     "amber": 180,
-    "red": 1904
+    "red": 1903
   },
-  "total_interested": 2099,
-  "oldest_age": 366,
+  "total_interested": 2103,
+  "oldest_age": 364,
   "repeat_accounts": [
     [
       "Willow Bridge Property Company ",
@@ -23260,11 +23304,11 @@
       42
     ],
     [
-      "Berkshire Hathaway HomeServices",
-      37
+      "Anytime Fitness NA ",
+      38
     ],
     [
-      "Anytime Fitness NA ",
+      "Berkshire Hathaway HomeServices",
       37
     ],
     [
@@ -23400,6 +23444,10 @@
       12
     ],
     [
+      "Huntington Learning Centers ",
+      11
+    ],
+    [
       "Rent-A-Center",
       11
     ],
@@ -23433,10 +23481,6 @@
     ],
     [
       "Dill Dinkers",
-      10
-    ],
-    [
-      "Huntington Learning Centers ",
       10
     ],
     [
@@ -23652,6 +23696,10 @@
       5
     ],
     [
+      "LKQ Corporation",
+      4
+    ],
+    [
       "Garner",
       4
     ],
@@ -23784,20 +23832,12 @@
       4
     ],
     [
-      "Oak Hill Management",
-      4
-    ],
-    [
       "Ovation Property Management",
       4
     ],
     [
       "Lakefield Veterinary Group",
       4
-    ],
-    [
-      "LKQ Corporation",
-      3
     ],
     [
       "S&S Property Management",
@@ -23940,6 +23980,10 @@
       3
     ],
     [
+      "Oak Hill Management",
+      3
+    ],
+    [
       "Aqua-Tots Swim Schools ",
       3
     ],
@@ -23954,6 +23998,10 @@
     [
       "CIP Communities",
       3
+    ],
+    [
+      "Regal Nails Salon & Spa ",
+      2
     ],
     [
       "iMatrix Chiropractic ",
