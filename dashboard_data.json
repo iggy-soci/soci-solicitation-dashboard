@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05 03:45 UTC",
+  "generated_at": "2026-12-05 13:05 UTC",
   "areas": [
     {
       "name": "Reporting Suite",
@@ -96,8 +96,8 @@
     "Genius Reviews": {
       "guide_id": "F11OvjUGYBIYfaucPWxJ887o804",
       "views_12mo": 0,
-      "responses_12mo": 439,
-      "interested": 439
+      "responses_12mo": 440,
+      "interested": 440
     },
     "Listings": {
       "guide_id": "jbgxmMUtN9G_4alojMhPxt254Pw",
@@ -114,8 +114,8 @@
     "AskGenius": {
       "guide_id": "l-ZJYMIkDkhjpkwtywaE2SJFraU",
       "views_12mo": 0,
-      "responses_12mo": 185,
-      "interested": 185
+      "responses_12mo": 187,
+      "interested": 187
     },
     "Engagements": {
       "guide_id": "_7D7DtErXXUl_I2oBeIxoDvSDk8",
@@ -135,6 +135,39 @@
       "age_days": 1,
       "sla": "green",
       "area": "Social"
+    },
+    {
+      "visitor": "1297387",
+      "email": "john.hadad@thedesignery.com",
+      "name": "",
+      "account": "The Designery",
+      "date": "2026-12-04",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Genius Reviews"
+    },
+    {
+      "visitor": "1312055",
+      "email": "mnixon@lunagrill.com",
+      "name": "",
+      "account": "Luna Grill",
+      "date": "2026-12-04",
+      "user_level": "Administrator",
+      "age_days": 1,
+      "sla": "green",
+      "area": "AskGenius"
+    },
+    {
+      "visitor": "1248835",
+      "email": "rzahedi@sympatico.ca",
+      "name": "",
+      "account": "Subway - North America",
+      "date": "2026-12-04",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "AskGenius"
     },
     {
       "visitor": "71365",
@@ -23260,19 +23293,19 @@
     }
   ],
   "level_counts": {
-    "Administrator": 176,
-    "Manager": 1922,
+    "Administrator": 177,
+    "Manager": 1924,
     "User": 0
   },
   "level_counts_extra": {
     "Unknown": 5
   },
   "sla_counts": {
-    "green": 16,
+    "green": 19,
     "amber": 179,
     "red": 1908
   },
-  "total_interested": 2103,
+  "total_interested": 2106,
   "oldest_age": 365,
   "repeat_accounts": [
     [
@@ -23281,7 +23314,7 @@
     ],
     [
       "Subway - North America",
-      70
+      71
     ],
     [
       "Travel Leaders Group",
