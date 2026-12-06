@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06 02:37 UTC",
+  "generated_at": "2026-12-06 11:35 UTC",
   "areas": [
     {
       "name": "Reporting Suite",
@@ -54,8 +54,8 @@
     "Reporting Suite": {
       "guide_id": "rILFx33CEJlliM0_2euuyYzqhFY",
       "views_12mo": 0,
-      "responses_12mo": 82,
-      "interested": 82
+      "responses_12mo": 80,
+      "interested": 80
     },
     "Reviews (Reputation)": {
       "guide_id": "rWD9ymPqN237cB2qoFYy_xlxzes",
@@ -23268,33 +23268,11 @@
       "age_days": 361,
       "sla": "red",
       "area": "Reporting Suite"
-    },
-    {
-      "visitor": "1064803",
-      "email": "bjohnson@stuartpowell.com",
-      "name": "",
-      "account": "Ford",
-      "date": "2025-12-05",
-      "user_level": "Manager",
-      "age_days": 366,
-      "sla": "red",
-      "area": "Reporting Suite"
-    },
-    {
-      "visitor": "1109844",
-      "email": "sstetson@orangetheoryfitness.com",
-      "name": "",
-      "account": "Orangetheory Fitness",
-      "date": "2025-12-05",
-      "user_level": "Manager",
-      "age_days": 366,
-      "sla": "red",
-      "area": "Reporting Suite"
     }
   ],
   "level_counts": {
     "Administrator": 177,
-    "Manager": 1925,
+    "Manager": 1923,
     "User": 0
   },
   "level_counts_extra": {
@@ -23303,10 +23281,10 @@
   "sla_counts": {
     "green": 18,
     "amber": 166,
-    "red": 1922
+    "red": 1920
   },
-  "total_interested": 2106,
-  "oldest_age": 366,
+  "total_interested": 2104,
+  "oldest_age": 361,
   "repeat_accounts": [
     [
       "Willow Bridge Property Company ",
@@ -23449,10 +23427,6 @@
       13
     ],
     [
-      "Orangetheory Fitness",
-      13
-    ],
-    [
       "Mill Creek Residential ",
       13
     ],
@@ -23466,6 +23440,10 @@
     ],
     [
       "Elements Massage",
+      12
+    ],
+    [
+      "Orangetheory Fitness",
       12
     ],
     [
@@ -23497,10 +23475,6 @@
       11
     ],
     [
-      "Ford",
-      11
-    ],
-    [
       "HomeWell Care Services",
       11
     ],
@@ -23526,6 +23500,10 @@
     ],
     [
       "Crowne Plaza",
+      10
+    ],
+    [
+      "Ford",
       10
     ],
     [
