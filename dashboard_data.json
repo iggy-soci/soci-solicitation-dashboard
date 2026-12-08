@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 00:42 UTC",
+  "generated_at": "2026-12-08 11:43 UTC",
   "areas": [
     {
       "name": "Reporting Suite",
@@ -66,8 +66,8 @@
     "Pages": {
       "guide_id": "YVLt4_RhtGetk67ELpMgfSCKUw0",
       "views_12mo": 0,
-      "responses_12mo": 25,
-      "interested": 25
+      "responses_12mo": 26,
+      "interested": 26
     },
     "Surveys": {
       "guide_id": "RLz8F0jmIzDqIwzo7WOPNNHQr4M",
@@ -96,8 +96,8 @@
     "Genius Reviews": {
       "guide_id": "F11OvjUGYBIYfaucPWxJ887o804",
       "views_12mo": 0,
-      "responses_12mo": 440,
-      "interested": 440
+      "responses_12mo": 441,
+      "interested": 441
     },
     "Listings": {
       "guide_id": "jbgxmMUtN9G_4alojMhPxt254Pw",
@@ -125,6 +125,28 @@
     }
   },
   "contacts": [
+    {
+      "visitor": "1300102",
+      "email": "hoboken@16handles.com",
+      "name": "",
+      "account": "16 Handles",
+      "date": "2026-12-07",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Pages"
+    },
+    {
+      "visitor": "1292664",
+      "email": "maria.ribeiro@ihg.com",
+      "name": "",
+      "account": "Crowne Plaza",
+      "date": "2026-12-07",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Genius Reviews"
+    },
     {
       "visitor": "1014146",
       "email": "barringtonil@hlcmail.com",
@@ -23272,18 +23294,18 @@
   ],
   "level_counts": {
     "Administrator": 176,
-    "Manager": 1926,
+    "Manager": 1928,
     "User": 0
   },
   "level_counts_extra": {
     "Unknown": 2
   },
   "sla_counts": {
-    "green": 13,
+    "green": 15,
     "amber": 150,
     "red": 1941
   },
-  "total_interested": 2104,
+  "total_interested": 2106,
   "oldest_age": 363,
   "repeat_accounts": [
     [
@@ -23455,6 +23477,10 @@
       12
     ],
     [
+      "Crowne Plaza",
+      11
+    ],
+    [
       "Huntington Learning Centers ",
       11
     ],
@@ -23496,10 +23522,6 @@
     ],
     [
       "Anterra",
-      10
-    ],
-    [
-      "Crowne Plaza",
       10
     ],
     [
@@ -24009,6 +24031,10 @@
     [
       "CIP Communities",
       3
+    ],
+    [
+      "16 Handles",
+      2
     ],
     [
       "Regal Nails Salon & Spa ",
