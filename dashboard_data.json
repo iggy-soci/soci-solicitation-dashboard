@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 11:43 UTC",
+  "generated_at": "2026-12-08 23:20 UTC",
   "areas": [
     {
       "name": "Reporting Suite",
@@ -835,7 +835,7 @@
       "name": "",
       "account": "Novellus Digital Marketing",
       "date": "2026-11-19",
-      "user_level": "Manager",
+      "user_level": "Administrator",
       "age_days": 19,
       "sla": "amber",
       "area": "Listings"
@@ -14288,7 +14288,7 @@
       "name": "",
       "account": "Life Time",
       "date": "2026-08-03",
-      "user_level": "Manager",
+      "user_level": "Administrator",
       "age_days": 127,
       "sla": "red",
       "area": "AskGenius"
@@ -23293,8 +23293,8 @@
     }
   ],
   "level_counts": {
-    "Administrator": 176,
-    "Manager": 1928,
+    "Administrator": 178,
+    "Manager": 1926,
     "User": 0
   },
   "level_counts_extra": {
