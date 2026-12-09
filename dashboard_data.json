@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09 07:50 UTC",
+  "generated_at": "2026-12-09 23:13 UTC",
   "areas": [
     {
       "name": "Reporting Suite",
@@ -54,14 +54,14 @@
     "Reporting Suite": {
       "guide_id": "rILFx33CEJlliM0_2euuyYzqhFY",
       "views_12mo": 0,
-      "responses_12mo": 80,
-      "interested": 80
+      "responses_12mo": 81,
+      "interested": 81
     },
     "Reviews (Reputation)": {
       "guide_id": "rWD9ymPqN237cB2qoFYy_xlxzes",
       "views_12mo": 0,
-      "responses_12mo": 290,
-      "interested": 290
+      "responses_12mo": 292,
+      "interested": 292
     },
     "Pages": {
       "guide_id": "YVLt4_RhtGetk67ELpMgfSCKUw0",
@@ -96,8 +96,8 @@
     "Genius Reviews": {
       "guide_id": "F11OvjUGYBIYfaucPWxJ887o804",
       "views_12mo": 0,
-      "responses_12mo": 441,
-      "interested": 441
+      "responses_12mo": 443,
+      "interested": 443
     },
     "Listings": {
       "guide_id": "jbgxmMUtN9G_4alojMhPxt254Pw",
@@ -120,11 +120,77 @@
     "Engagements": {
       "guide_id": "_7D7DtErXXUl_I2oBeIxoDvSDk8",
       "views_12mo": 0,
-      "responses_12mo": 253,
-      "interested": 253
+      "responses_12mo": 254,
+      "interested": 254
     }
   },
   "contacts": [
+    {
+      "visitor": "1318902",
+      "email": "james.rozario@ihg.com",
+      "name": "",
+      "account": "Holiday Inn",
+      "date": "2026-12-09",
+      "user_level": "Manager",
+      "age_days": 0,
+      "sla": "green",
+      "area": "Genius Reviews"
+    },
+    {
+      "visitor": "1294256",
+      "email": "kovi@everlinecoatings.com",
+      "name": "",
+      "account": "EverLine",
+      "date": "2026-12-09",
+      "user_level": "Manager",
+      "age_days": 0,
+      "sla": "green",
+      "area": "Genius Reviews"
+    },
+    {
+      "visitor": "1318795",
+      "email": "lori.rogers@monarchinvestment.com",
+      "name": "",
+      "account": "Monarch Investment and Management Group",
+      "date": "2026-12-08",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Reporting Suite"
+    },
+    {
+      "visitor": "1298683",
+      "email": "chelseasm@pvolvestudios.com",
+      "name": "",
+      "account": "Pvolve",
+      "date": "2026-12-08",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Reviews (Reputation)"
+    },
+    {
+      "visitor": "1223513",
+      "email": "kderibeprey@marcoregion.com",
+      "name": "",
+      "account": "Drybar",
+      "date": "2026-12-08",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Reviews (Reputation)"
+    },
+    {
+      "visitor": "1320504",
+      "email": "kabulonga@kumon.org",
+      "name": "",
+      "account": "Kumon Europe & Africa",
+      "date": "2026-12-08",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Engagements"
+    },
     {
       "visitor": "1300102",
       "email": "hoboken@16handles.com",
@@ -23294,18 +23360,18 @@
   ],
   "level_counts": {
     "Administrator": 180,
-    "Manager": 1924,
+    "Manager": 1930,
     "User": 0
   },
   "level_counts_extra": {
     "Unknown": 2
   },
   "sla_counts": {
-    "green": 13,
+    "green": 19,
     "amber": 148,
     "red": 1945
   },
-  "total_interested": 2106,
+  "total_interested": 2112,
   "oldest_age": 364,
   "repeat_accounts": [
     [
@@ -23365,6 +23431,10 @@
       25
     ],
     [
+      "Holiday Inn",
+      24
+    ],
+    [
       "Vetcor",
       24
     ],
@@ -23374,10 +23444,6 @@
     ],
     [
       "Signarama",
-      23
-    ],
-    [
-      "Holiday Inn",
       23
     ],
     [
@@ -23425,6 +23491,10 @@
       16
     ],
     [
+      "Monarch Investment and Management Group",
+      15
+    ],
+    [
       "voco",
       15
     ],
@@ -23434,10 +23504,6 @@
     ],
     [
       "Venterra Living",
-      14
-    ],
-    [
-      "Monarch Investment and Management Group",
       14
     ],
     [
@@ -23657,6 +23723,14 @@
       6
     ],
     [
+      "EverLine",
+      5
+    ],
+    [
+      "Kumon Europe & Africa",
+      5
+    ],
+    [
       "Waxing the City ",
       5
     ],
@@ -23753,10 +23827,6 @@
       4
     ],
     [
-      "Kumon Europe & Africa",
-      4
-    ],
-    [
       "Embrey Management Service",
       4
     ],
@@ -23850,10 +23920,6 @@
     ],
     [
       "Little Kickers",
-      4
-    ],
-    [
-      "EverLine",
       4
     ],
     [
@@ -24031,6 +24097,10 @@
     [
       "CIP Communities",
       3
+    ],
+    [
+      "Pvolve",
+      2
     ],
     [
       "16 Handles",
