@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 04:40 UTC",
+  "generated_at": "2026-12-11 21:47 UTC",
   "areas": [
     {
       "name": "Reporting Suite",
@@ -54,8 +54,8 @@
     "Reporting Suite": {
       "guide_id": "rILFx33CEJlliM0_2euuyYzqhFY",
       "views_12mo": 0,
-      "responses_12mo": 81,
-      "interested": 81
+      "responses_12mo": 80,
+      "interested": 80
     },
     "Reviews (Reputation)": {
       "guide_id": "rWD9ymPqN237cB2qoFYy_xlxzes",
@@ -66,8 +66,8 @@
     "Pages": {
       "guide_id": "YVLt4_RhtGetk67ELpMgfSCKUw0",
       "views_12mo": 0,
-      "responses_12mo": 26,
-      "interested": 26
+      "responses_12mo": 27,
+      "interested": 27
     },
     "Surveys": {
       "guide_id": "RLz8F0jmIzDqIwzo7WOPNNHQr4M",
@@ -78,14 +78,14 @@
     "Social": {
       "guide_id": "9rXIUYUOHKuy43Tu_rCLut1I9Zg",
       "views_12mo": 0,
-      "responses_12mo": 601,
-      "interested": 601
+      "responses_12mo": 602,
+      "interested": 602
     },
     "Genius Social": {
       "guide_id": "zu1Vo9RS6s9O0bDjJWZ9UjgUyQk",
       "views_12mo": 0,
-      "responses_12mo": 183,
-      "interested": 183
+      "responses_12mo": 184,
+      "interested": 184
     },
     "Genius Search": {
       "guide_id": "XCCXd_JVbuW1pkRKIHqF7fd6GEo",
@@ -96,8 +96,8 @@
     "Genius Reviews": {
       "guide_id": "F11OvjUGYBIYfaucPWxJ887o804",
       "views_12mo": 0,
-      "responses_12mo": 445,
-      "interested": 445
+      "responses_12mo": 446,
+      "interested": 446
     },
     "Listings": {
       "guide_id": "jbgxmMUtN9G_4alojMhPxt254Pw",
@@ -120,11 +120,66 @@
     "Engagements": {
       "guide_id": "_7D7DtErXXUl_I2oBeIxoDvSDk8",
       "views_12mo": 0,
-      "responses_12mo": 256,
-      "interested": 256
+      "responses_12mo": 257,
+      "interested": 257
     }
   },
   "contacts": [
+    {
+      "visitor": "1308795",
+      "email": "pamela@travelboutiquevip.com",
+      "name": "",
+      "account": "Travel Leaders Group",
+      "date": "2026-12-11",
+      "user_level": "Manager",
+      "age_days": 0,
+      "sla": "green",
+      "area": "Social"
+    },
+    {
+      "visitor": "839007",
+      "email": "ax7074@att.com",
+      "name": "",
+      "account": "AT&T",
+      "date": "2026-12-10",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Pages"
+    },
+    {
+      "visitor": "1323571",
+      "email": "adesola.anifalaje@skyzone.com",
+      "name": "",
+      "account": "Sky Zone",
+      "date": "2026-12-10",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Genius Social"
+    },
+    {
+      "visitor": "367118",
+      "email": "rakesh.patel@kiddieacademy.net",
+      "name": "",
+      "account": "Kiddie Academy",
+      "date": "2026-12-10",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Genius Reviews"
+    },
+    {
+      "visitor": "1319769",
+      "email": "dayana.alston@jyl-strategies.com",
+      "name": "",
+      "account": "KidsUnited USA",
+      "date": "2026-12-10",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Engagements"
+    },
     {
       "visitor": "321214",
       "email": "ar147j@att.com",
@@ -23022,7 +23077,7 @@
       "name": "",
       "account": "Capital Square Living",
       "date": "2026-04-13",
-      "user_level": "Unknown",
+      "user_level": "Manager",
       "age_days": 242,
       "sla": "red",
       "area": "Reporting Suite"
@@ -23389,50 +23444,39 @@
       "age_days": 364,
       "sla": "red",
       "area": "Reporting Suite"
-    },
-    {
-      "visitor": "150251",
-      "email": "foxwood@adaracommunities.com",
-      "name": "",
-      "account": "Adara Communities ",
-      "date": "2025-12-10",
-      "user_level": "Manager",
-      "age_days": 366,
-      "sla": "red",
-      "area": "Reporting Suite"
     }
   ],
   "level_counts": {
     "Administrator": 180,
-    "Manager": 1933,
+    "Manager": 1938,
     "User": 0
   },
   "level_counts_extra": {
-    "Unknown": 3
+    "Unknown": 2
   },
   "sla_counts": {
-    "green": 16,
+    "green": 21,
     "amber": 128,
-    "red": 1972
+    "red": 1971
   },
-  "total_interested": 2116,
-  "oldest_age": 366,
+  "total_interested": 2120,
+  "oldest_age": 364,
   "repeat_accounts": [
     [
       "Willow Bridge Property Company ",
       77
     ],
     [
+      "Travel Leaders Group",
+      71
+    ],
+    [
       "Subway - North America",
       71
     ],
     [
-      "Travel Leaders Group",
-      70
-    ],
-    [
       "AT&T",
-      53
+      54
     ],
     [
       "Avenue5 Residential",
@@ -23464,7 +23508,7 @@
     ],
     [
       "Sky Zone",
-      30
+      31
     ],
     [
       "Holiday Inn Express",
@@ -23551,15 +23595,15 @@
       14
     ],
     [
-      "Adara Communities ",
-      14
-    ],
-    [
       "Lightbridge Academy",
       13
     ],
     [
       "Mill Creek Residential ",
+      13
+    ],
+    [
+      "Adara Communities ",
       13
     ],
     [
@@ -23619,6 +23663,10 @@
       11
     ],
     [
+      "Kiddie Academy",
+      10
+    ],
+    [
       "Any Lab Test Now",
       10
     ],
@@ -23652,10 +23700,6 @@
     ],
     [
       "Sport Clips",
-      9
-    ],
-    [
-      "Kiddie Academy",
       9
     ],
     [
@@ -23707,6 +23751,10 @@
       8
     ],
     [
+      "KidsUnited USA",
+      7
+    ],
+    [
       "Transworld Business Advisors ",
       7
     ],
@@ -23725,10 +23773,6 @@
     [
       "American Freight NewCo",
       7
-    ],
-    [
-      "KidsUnited USA",
-      6
     ],
     [
       "KidStrong",
