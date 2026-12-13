@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13 04:06 UTC",
+  "generated_at": "2026-12-13 19:24 UTC",
   "areas": [
     {
       "name": "Reporting Suite",
@@ -54,14 +54,14 @@
     "Reporting Suite": {
       "guide_id": "rILFx33CEJlliM0_2euuyYzqhFY",
       "views_12mo": 0,
-      "responses_12mo": 80,
-      "interested": 80
+      "responses_12mo": 78,
+      "interested": 78
     },
     "Reviews (Reputation)": {
       "guide_id": "rWD9ymPqN237cB2qoFYy_xlxzes",
       "views_12mo": 0,
-      "responses_12mo": 292,
-      "interested": 292
+      "responses_12mo": 293,
+      "interested": 293
     },
     "Pages": {
       "guide_id": "YVLt4_RhtGetk67ELpMgfSCKUw0",
@@ -125,6 +125,17 @@
     }
   },
   "contacts": [
+    {
+      "visitor": "1324128",
+      "email": "Luna17@lunagrill.com",
+      "name": "",
+      "account": "Luna Grill",
+      "date": "2026-12-12",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Reviews (Reputation)"
+    },
     {
       "visitor": "1317520",
       "email": "pm.thecolton@avenue5apt.com",
@@ -23477,32 +23488,10 @@
       "age_days": 362,
       "sla": "red",
       "area": "Reporting Suite"
-    },
-    {
-      "visitor": "882458",
-      "email": "PanamaCityFL@anytimefitness.com",
-      "name": "",
-      "account": "Anytime Fitness NA ",
-      "date": "2025-12-12",
-      "user_level": "Manager",
-      "age_days": 366,
-      "sla": "red",
-      "area": "Reporting Suite"
-    },
-    {
-      "visitor": "1106688",
-      "email": "pgriffith@pacapts.com",
-      "name": "",
-      "account": "LivCor",
-      "date": "2025-12-12",
-      "user_level": "Administrator",
-      "age_days": 366,
-      "sla": "red",
-      "area": "Reporting Suite"
     }
   ],
   "level_counts": {
-    "Administrator": 182,
+    "Administrator": 181,
     "Manager": 1940,
     "User": 0
   },
@@ -23510,12 +23499,12 @@
     "Unknown": 3
   },
   "sla_counts": {
-    "green": 22,
+    "green": 23,
     "amber": 114,
-    "red": 1989
+    "red": 1987
   },
-  "total_interested": 2125,
-  "oldest_age": 366,
+  "total_interested": 2124,
+  "oldest_age": 362,
   "repeat_accounts": [
     [
       "Willow Bridge Property Company ",
@@ -23547,7 +23536,7 @@
     ],
     [
       "Anytime Fitness NA ",
-      39
+      38
     ],
     [
       "Berkshire Hathaway HomeServices",
@@ -24244,6 +24233,10 @@
     [
       "CIP Communities",
       3
+    ],
+    [
+      "Luna Grill",
+      2
     ],
     [
       "Pvolve",
