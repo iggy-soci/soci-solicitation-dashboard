@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 02:33 UTC",
+  "generated_at": "2026-12-16 14:04 UTC",
   "areas": [
     {
       "name": "Reporting Suite",
@@ -78,8 +78,8 @@
     "Social": {
       "guide_id": "9rXIUYUOHKuy43Tu_rCLut1I9Zg",
       "views_12mo": 0,
-      "responses_12mo": 606,
-      "interested": 606
+      "responses_12mo": 608,
+      "interested": 608
     },
     "Genius Social": {
       "guide_id": "zu1Vo9RS6s9O0bDjJWZ9UjgUyQk",
@@ -125,6 +125,28 @@
     }
   },
   "contacts": [
+    {
+      "visitor": "1320801",
+      "email": "jburr@americanveterinarygroup.com",
+      "name": "",
+      "account": "General Practice",
+      "date": "2026-12-15",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Social"
+    },
+    {
+      "visitor": "306411",
+      "email": "bdstore220@bdrestaurants.com",
+      "name": "",
+      "account": "Good Times & Bad Daddy's",
+      "date": "2026-12-15",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Social"
+    },
     {
       "visitor": "1281174",
       "email": "sabri.chouaib@ihg.com",
@@ -23591,18 +23613,18 @@
   ],
   "level_counts": {
     "Administrator": 182,
-    "Manager": 1948,
+    "Manager": 1950,
     "User": 0
   },
   "level_counts_extra": {
     "Unknown": 3
   },
   "sla_counts": {
-    "green": 26,
+    "green": 28,
     "amber": 104,
     "red": 2003
   },
-  "total_interested": 2133,
+  "total_interested": 2135,
   "oldest_age": 365,
   "repeat_accounts": [
     [
@@ -24182,6 +24204,10 @@
       4
     ],
     [
+      "General Practice",
+      3
+    ],
+    [
       "JEI Learning Center",
       3
     ],
@@ -24383,10 +24409,6 @@
     ],
     [
       "Floor Coverings International",
-      2
-    ],
-    [
-      "General Practice",
       2
     ],
     [
