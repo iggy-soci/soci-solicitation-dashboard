@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 02:41 UTC",
+  "generated_at": "2026-12-17 09:26 UTC",
   "areas": [
     {
       "name": "Reporting Suite",
@@ -54,8 +54,8 @@
     "Reporting Suite": {
       "guide_id": "rILFx33CEJlliM0_2euuyYzqhFY",
       "views_12mo": 0,
-      "responses_12mo": 78,
-      "interested": 78
+      "responses_12mo": 77,
+      "interested": 77
     },
     "Reviews (Reputation)": {
       "guide_id": "rWD9ymPqN237cB2qoFYy_xlxzes",
@@ -78,14 +78,14 @@
     "Social": {
       "guide_id": "9rXIUYUOHKuy43Tu_rCLut1I9Zg",
       "views_12mo": 0,
-      "responses_12mo": 608,
-      "interested": 608
+      "responses_12mo": 610,
+      "interested": 610
     },
     "Genius Social": {
       "guide_id": "zu1Vo9RS6s9O0bDjJWZ9UjgUyQk",
       "views_12mo": 0,
-      "responses_12mo": 185,
-      "interested": 185
+      "responses_12mo": 186,
+      "interested": 186
     },
     "Genius Search": {
       "guide_id": "XCCXd_JVbuW1pkRKIHqF7fd6GEo",
@@ -125,6 +125,39 @@
     }
   },
   "contacts": [
+    {
+      "visitor": "1189991",
+      "email": "k-knacks@forddirect.com",
+      "name": "",
+      "account": "Ford",
+      "date": "2026-12-16",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Social"
+    },
+    {
+      "visitor": "1163638",
+      "email": "gdoebele@blockmultifamily.com",
+      "name": "",
+      "account": "Block Multifamily Group",
+      "date": "2026-12-16",
+      "user_level": "Administrator",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Social"
+    },
+    {
+      "visitor": "1205299",
+      "email": "pwheats37@gmail.com",
+      "name": "",
+      "account": "Pedego Electric Bikes",
+      "date": "2026-12-16",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Genius Social"
+    },
     {
       "visitor": "1320801",
       "email": "jburr@americanveterinarygroup.com",
@@ -23598,34 +23631,23 @@
       "age_days": 365,
       "sla": "red",
       "area": "Reporting Suite"
-    },
-    {
-      "visitor": "988325",
-      "email": "jrb.solika@gmail.com",
-      "name": "",
-      "account": "JINYA USA",
-      "date": "2025-12-16",
-      "user_level": "Manager",
-      "age_days": 366,
-      "sla": "red",
-      "area": "Reporting Suite"
     }
   ],
   "level_counts": {
-    "Administrator": 182,
-    "Manager": 1950,
+    "Administrator": 183,
+    "Manager": 1951,
     "User": 0
   },
   "level_counts_extra": {
     "Unknown": 3
   },
   "sla_counts": {
-    "green": 22,
+    "green": 25,
     "amber": 100,
-    "red": 2013
+    "red": 2012
   },
-  "total_interested": 2135,
-  "oldest_age": 366,
+  "total_interested": 2137,
+  "oldest_age": 365,
   "repeat_accounts": [
     [
       "Willow Bridge Property Company ",
@@ -23796,6 +23818,14 @@
       12
     ],
     [
+      "Ford",
+      11
+    ],
+    [
+      "Pedego Electric Bikes",
+      11
+    ],
+    [
       "Crowne Plaza",
       11
     ],
@@ -23845,14 +23875,6 @@
     ],
     [
       "Anterra",
-      10
-    ],
-    [
-      "Ford",
-      10
-    ],
-    [
-      "Pedego Electric Bikes",
       10
     ],
     [
@@ -24204,6 +24226,10 @@
       4
     ],
     [
+      "Block Multifamily Group",
+      3
+    ],
+    [
       "General Practice",
       3
     ],
@@ -24524,10 +24550,6 @@
       2
     ],
     [
-      "Block Multifamily Group",
-      2
-    ],
-    [
       "Allied Residential ",
       2
     ],
@@ -24657,10 +24679,6 @@
     ],
     [
       "AIM Recycling - Ontario",
-      2
-    ],
-    [
-      "JINYA USA",
       2
     ],
     [
