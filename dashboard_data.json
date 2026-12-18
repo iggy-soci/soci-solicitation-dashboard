@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 04:41 UTC",
+  "generated_at": "2026-12-18 11:00 UTC",
   "areas": [
     {
       "name": "Reporting Suite",
@@ -54,8 +54,8 @@
     "Reporting Suite": {
       "guide_id": "rILFx33CEJlliM0_2euuyYzqhFY",
       "views_12mo": 0,
-      "responses_12mo": 77,
-      "interested": 77
+      "responses_12mo": 76,
+      "interested": 76
     },
     "Reviews (Reputation)": {
       "guide_id": "rWD9ymPqN237cB2qoFYy_xlxzes",
@@ -78,8 +78,8 @@
     "Social": {
       "guide_id": "9rXIUYUOHKuy43Tu_rCLut1I9Zg",
       "views_12mo": 0,
-      "responses_12mo": 610,
-      "interested": 610
+      "responses_12mo": 611,
+      "interested": 611
     },
     "Genius Social": {
       "guide_id": "zu1Vo9RS6s9O0bDjJWZ9UjgUyQk",
@@ -96,8 +96,8 @@
     "Genius Reviews": {
       "guide_id": "F11OvjUGYBIYfaucPWxJ887o804",
       "views_12mo": 0,
-      "responses_12mo": 449,
-      "interested": 449
+      "responses_12mo": 450,
+      "interested": 450
     },
     "Listings": {
       "guide_id": "jbgxmMUtN9G_4alojMhPxt254Pw",
@@ -114,8 +114,8 @@
     "AskGenius": {
       "guide_id": "l-ZJYMIkDkhjpkwtywaE2SJFraU",
       "views_12mo": 0,
-      "responses_12mo": 188,
-      "interested": 188
+      "responses_12mo": 189,
+      "interested": 189
     },
     "Engagements": {
       "guide_id": "_7D7DtErXXUl_I2oBeIxoDvSDk8",
@@ -125,6 +125,39 @@
     }
   },
   "contacts": [
+    {
+      "visitor": "1273989",
+      "email": "melanie@nessertravel.com",
+      "name": "",
+      "account": "Travel Leaders Group",
+      "date": "2026-12-17",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Social"
+    },
+    {
+      "visitor": "691873",
+      "email": "store226@portofsubs.net",
+      "name": "",
+      "account": "Port of Subs",
+      "date": "2026-12-17",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Genius Reviews"
+    },
+    {
+      "visitor": "1305522",
+      "email": "psp4638@petsuppliesplus.com",
+      "name": "",
+      "account": "Pet Supplies Plus",
+      "date": "2026-12-17",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "AskGenius"
+    },
     {
       "visitor": "1189991",
       "email": "k-knacks@forddirect.com",
@@ -23620,34 +23653,23 @@
       "age_days": 364,
       "sla": "red",
       "area": "Reporting Suite"
-    },
-    {
-      "visitor": "1118166",
-      "email": "TX330.gm@gocarwash.com",
-      "name": "",
-      "account": "GO Car Wash",
-      "date": "2025-12-17",
-      "user_level": "Manager",
-      "age_days": 366,
-      "sla": "red",
-      "area": "Reporting Suite"
     }
   ],
   "level_counts": {
     "Administrator": 183,
-    "Manager": 1952,
+    "Manager": 1954,
     "User": 0
   },
   "level_counts_extra": {
     "Unknown": 2
   },
   "sla_counts": {
-    "green": 21,
+    "green": 24,
     "amber": 94,
-    "red": 2022
+    "red": 2021
   },
-  "total_interested": 2137,
-  "oldest_age": 366,
+  "total_interested": 2139,
+  "oldest_age": 364,
   "repeat_accounts": [
     [
       "Willow Bridge Property Company ",
@@ -23655,7 +23677,7 @@
     ],
     [
       "Travel Leaders Group",
-      73
+      74
     ],
     [
       "Subway - North America",
@@ -23727,7 +23749,7 @@
     ],
     [
       "Pet Supplies Plus",
-      19
+      20
     ],
     [
       "Sylvan Learning",
@@ -23950,10 +23972,6 @@
       7
     ],
     [
-      "GO Car Wash",
-      7
-    ],
-    [
       "Chamberlin Associates",
       7
     ],
@@ -23979,6 +23997,10 @@
     ],
     [
       "Burn Boot Camp",
+      6
+    ],
+    [
+      "GO Car Wash",
       6
     ],
     [
@@ -24392,6 +24414,10 @@
     [
       "CIP Communities",
       3
+    ],
+    [
+      "Port of Subs",
+      2
     ],
     [
       "Pvolve",
