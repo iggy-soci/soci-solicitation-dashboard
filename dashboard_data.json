@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 05:37 UTC",
+  "generated_at": "2026-12-19 11:42 UTC",
   "areas": [
     {
       "name": "Reporting Suite",
@@ -60,8 +60,8 @@
     "Reviews (Reputation)": {
       "guide_id": "rWD9ymPqN237cB2qoFYy_xlxzes",
       "views_12mo": 0,
-      "responses_12mo": 294,
-      "interested": 294
+      "responses_12mo": 295,
+      "interested": 295
     },
     "Pages": {
       "guide_id": "YVLt4_RhtGetk67ELpMgfSCKUw0",
@@ -78,8 +78,8 @@
     "Social": {
       "guide_id": "9rXIUYUOHKuy43Tu_rCLut1I9Zg",
       "views_12mo": 0,
-      "responses_12mo": 611,
-      "interested": 611
+      "responses_12mo": 613,
+      "interested": 613
     },
     "Genius Social": {
       "guide_id": "zu1Vo9RS6s9O0bDjJWZ9UjgUyQk",
@@ -114,17 +114,83 @@
     "AskGenius": {
       "guide_id": "l-ZJYMIkDkhjpkwtywaE2SJFraU",
       "views_12mo": 0,
-      "responses_12mo": 189,
-      "interested": 189
+      "responses_12mo": 191,
+      "interested": 191
     },
     "Engagements": {
       "guide_id": "_7D7DtErXXUl_I2oBeIxoDvSDk8",
       "views_12mo": 0,
-      "responses_12mo": 259,
-      "interested": 259
+      "responses_12mo": 260,
+      "interested": 260
     }
   },
   "contacts": [
+    {
+      "visitor": "367118",
+      "email": "rakesh.patel@kiddieacademy.net",
+      "name": "",
+      "account": "Kiddie Academy",
+      "date": "2026-12-18",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Reviews (Reputation)"
+    },
+    {
+      "visitor": "1165046",
+      "email": "thegroveatperryleasing@royalamerican.com",
+      "name": "",
+      "account": "Royal American Management",
+      "date": "2026-12-18",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Social"
+    },
+    {
+      "visitor": "166500",
+      "email": "aryan51301@icloud.com",
+      "name": "",
+      "account": "Jersey Mike's Subs",
+      "date": "2026-12-18",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Social"
+    },
+    {
+      "visitor": "1166708",
+      "email": "negayaknox+negaya.knox@yahoo.com",
+      "name": "",
+      "account": "Liberty Tax",
+      "date": "2026-12-18",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "AskGenius"
+    },
+    {
+      "visitor": "1312307",
+      "email": "nicole.lehrhoff@gtb.com",
+      "name": "",
+      "account": "Ford",
+      "date": "2026-12-18",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "AskGenius"
+    },
+    {
+      "visitor": "991072",
+      "email": "braintreelmc@aqua-tots.com",
+      "name": "",
+      "account": "Aqua-Tots Swim Schools ",
+      "date": "2026-12-18",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Engagements"
+    },
     {
       "visitor": "1273989",
       "email": "melanie@nessertravel.com",
@@ -23657,18 +23723,18 @@
   ],
   "level_counts": {
     "Administrator": 183,
-    "Manager": 1953,
+    "Manager": 1959,
     "User": 0
   },
   "level_counts_extra": {
     "Unknown": 3
   },
   "sla_counts": {
-    "green": 18,
+    "green": 24,
     "amber": 87,
     "red": 2034
   },
-  "total_interested": 2139,
+  "total_interested": 2145,
   "oldest_age": 365,
   "repeat_accounts": [
     [
@@ -23708,11 +23774,11 @@
       37
     ],
     [
-      "Cruise Planners | CP Pro",
-      32
+      "Liberty Tax",
+      33
     ],
     [
-      "Liberty Tax",
+      "Cruise Planners | CP Pro",
       32
     ],
     [
@@ -23816,6 +23882,10 @@
       13
     ],
     [
+      "Ford",
+      12
+    ],
+    [
       "InterContinental",
       12
     ],
@@ -23840,7 +23910,7 @@
       12
     ],
     [
-      "Ford",
+      "Kiddie Academy",
       11
     ],
     [
@@ -23880,10 +23950,6 @@
       11
     ],
     [
-      "Kiddie Academy",
-      10
-    ],
-    [
       "Any Lab Test Now",
       10
     ],
@@ -23898,6 +23964,10 @@
     [
       "Anterra",
       10
+    ],
+    [
+      "Jersey Mike's Subs",
+      9
     ],
     [
       "Decorating Den Interiors",
@@ -23937,10 +24007,6 @@
     ],
     [
       "KOA",
-      8
-    ],
-    [
-      "Jersey Mike's Subs",
       8
     ],
     [
@@ -24104,6 +24170,10 @@
       5
     ],
     [
+      "Aqua-Tots Swim Schools ",
+      4
+    ],
+    [
       "Eggs Up Grill",
       4
     ],
@@ -24246,6 +24316,10 @@
     [
       "Lakefield Veterinary Group",
       4
+    ],
+    [
+      "Royal American Management",
+      3
     ],
     [
       "Block Multifamily Group",
@@ -24404,10 +24478,6 @@
       3
     ],
     [
-      "Aqua-Tots Swim Schools ",
-      3
-    ],
-    [
       "Candlewood Suites",
       3
     ],
@@ -24537,10 +24607,6 @@
     ],
     [
       "Floyd's 99 Barbershop ",
-      2
-    ],
-    [
-      "Royal American Management",
       2
     ],
     [
