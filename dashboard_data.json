@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 11:42 UTC",
+  "generated_at": "2026-12-19 16:46 UTC",
   "areas": [
     {
       "name": "Reporting Suite",
@@ -23396,7 +23396,7 @@
       "name": "",
       "account": "Capital Square Living",
       "date": "2026-04-13",
-      "user_level": "Unknown",
+      "user_level": "Manager",
       "age_days": 250,
       "sla": "red",
       "area": "Reporting Suite"
@@ -23723,11 +23723,11 @@
   ],
   "level_counts": {
     "Administrator": 183,
-    "Manager": 1959,
+    "Manager": 1960,
     "User": 0
   },
   "level_counts_extra": {
-    "Unknown": 3
+    "Unknown": 2
   },
   "sla_counts": {
     "green": 24,
