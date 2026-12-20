@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 02:12 UTC",
+  "generated_at": "2026-12-20 08:38 UTC",
   "areas": [
     {
       "name": "Reporting Suite",
@@ -54,8 +54,8 @@
     "Reporting Suite": {
       "guide_id": "rILFx33CEJlliM0_2euuyYzqhFY",
       "views_12mo": 0,
-      "responses_12mo": 76,
-      "interested": 76
+      "responses_12mo": 75,
+      "interested": 75
     },
     "Reviews (Reputation)": {
       "guide_id": "rWD9ymPqN237cB2qoFYy_xlxzes",
@@ -72,8 +72,8 @@
     "Surveys": {
       "guide_id": "RLz8F0jmIzDqIwzo7WOPNNHQr4M",
       "views_12mo": 0,
-      "responses_12mo": 16,
-      "interested": 16
+      "responses_12mo": 17,
+      "interested": 17
     },
     "Social": {
       "guide_id": "9rXIUYUOHKuy43Tu_rCLut1I9Zg",
@@ -125,6 +125,17 @@
     }
   },
   "contacts": [
+    {
+      "visitor": "1322543",
+      "email": "rosezella@summitreuse.com",
+      "name": "",
+      "account": "Uptown Cheapskate",
+      "date": "2026-12-19",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Surveys"
+    },
     {
       "visitor": "367118",
       "email": "rakesh.patel@kiddieacademy.net",
@@ -23708,17 +23719,6 @@
       "age_days": 350,
       "sla": "red",
       "area": "Reporting Suite"
-    },
-    {
-      "visitor": "302587",
-      "email": "DK9840@att.com",
-      "name": "",
-      "account": "AT&T",
-      "date": "2025-12-19",
-      "user_level": "Manager",
-      "age_days": 366,
-      "sla": "red",
-      "area": "Reporting Suite"
     }
   ],
   "level_counts": {
@@ -23730,12 +23730,12 @@
     "Unknown": 2
   },
   "sla_counts": {
-    "green": 23,
+    "green": 24,
     "amber": 77,
-    "red": 2045
+    "red": 2044
   },
   "total_interested": 2145,
-  "oldest_age": 366,
+  "oldest_age": 350,
   "repeat_accounts": [
     [
       "Willow Bridge Property Company ",
@@ -23751,7 +23751,7 @@
     ],
     [
       "AT&T",
-      54
+      53
     ],
     [
       "Avenue5 Residential",
@@ -24090,6 +24090,10 @@
       6
     ],
     [
+      "Uptown Cheapskate",
+      5
+    ],
+    [
       "EverLine",
       5
     ],
@@ -24219,10 +24223,6 @@
     ],
     [
       "The Dog Stop",
-      4
-    ],
-    [
-      "Uptown Cheapskate",
       4
     ],
     [
