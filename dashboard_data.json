@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 02:29 UTC",
+  "generated_at": "2026-12-21 09:33 UTC",
   "areas": [
     {
       "name": "Reporting Suite",
@@ -84,8 +84,8 @@
     "Genius Social": {
       "guide_id": "zu1Vo9RS6s9O0bDjJWZ9UjgUyQk",
       "views_12mo": 0,
-      "responses_12mo": 186,
-      "interested": 186
+      "responses_12mo": 187,
+      "interested": 187
     },
     "Genius Search": {
       "guide_id": "XCCXd_JVbuW1pkRKIHqF7fd6GEo",
@@ -125,6 +125,17 @@
     }
   },
   "contacts": [
+    {
+      "visitor": "1179072",
+      "email": "sduhaime@orangetheoryfitness.ca",
+      "name": "",
+      "account": "Orangetheory Fitness Canada",
+      "date": "2026-12-20",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Genius Social"
+    },
     {
       "visitor": "1322543",
       "email": "rosezella@summitreuse.com",
@@ -23723,18 +23734,18 @@
   ],
   "level_counts": {
     "Administrator": 183,
-    "Manager": 1960,
+    "Manager": 1961,
     "User": 0
   },
   "level_counts_extra": {
     "Unknown": 2
   },
   "sla_counts": {
-    "green": 23,
+    "green": 24,
     "amber": 67,
     "red": 2055
   },
-  "total_interested": 2145,
+  "total_interested": 2146,
   "oldest_age": 351,
   "repeat_accounts": [
     [
@@ -23882,6 +23893,10 @@
       13
     ],
     [
+      "Orangetheory Fitness Canada",
+      12
+    ],
+    [
       "Ford",
       12
     ],
@@ -23931,10 +23946,6 @@
     ],
     [
       "FSC Franchise Brands",
-      11
-    ],
-    [
-      "Orangetheory Fitness Canada",
       11
     ],
     [
