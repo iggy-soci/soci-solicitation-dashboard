@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 01:59 UTC",
+  "generated_at": "2026-12-22 08:44 UTC",
   "areas": [
     {
       "name": "Reporting Suite",
@@ -60,8 +60,8 @@
     "Reviews (Reputation)": {
       "guide_id": "rWD9ymPqN237cB2qoFYy_xlxzes",
       "views_12mo": 0,
-      "responses_12mo": 295,
-      "interested": 295
+      "responses_12mo": 296,
+      "interested": 296
     },
     "Pages": {
       "guide_id": "YVLt4_RhtGetk67ELpMgfSCKUw0",
@@ -78,14 +78,14 @@
     "Social": {
       "guide_id": "9rXIUYUOHKuy43Tu_rCLut1I9Zg",
       "views_12mo": 0,
-      "responses_12mo": 613,
-      "interested": 613
+      "responses_12mo": 615,
+      "interested": 615
     },
     "Genius Social": {
       "guide_id": "zu1Vo9RS6s9O0bDjJWZ9UjgUyQk",
       "views_12mo": 0,
-      "responses_12mo": 187,
-      "interested": 187
+      "responses_12mo": 189,
+      "interested": 189
     },
     "Genius Search": {
       "guide_id": "XCCXd_JVbuW1pkRKIHqF7fd6GEo",
@@ -96,8 +96,8 @@
     "Genius Reviews": {
       "guide_id": "F11OvjUGYBIYfaucPWxJ887o804",
       "views_12mo": 0,
-      "responses_12mo": 450,
-      "interested": 450
+      "responses_12mo": 451,
+      "interested": 451
     },
     "Listings": {
       "guide_id": "jbgxmMUtN9G_4alojMhPxt254Pw",
@@ -120,11 +120,88 @@
     "Engagements": {
       "guide_id": "_7D7DtErXXUl_I2oBeIxoDvSDk8",
       "views_12mo": 0,
-      "responses_12mo": 260,
-      "interested": 260
+      "responses_12mo": 261,
+      "interested": 261
     }
   },
   "contacts": [
+    {
+      "visitor": "1173725",
+      "email": "blythe@groceryoutlet.com",
+      "name": "",
+      "account": "Grocery Outlet",
+      "date": "2026-12-22",
+      "user_level": "Manager",
+      "age_days": 0,
+      "sla": "green",
+      "area": "Genius Social"
+    },
+    {
+      "visitor": "1296731",
+      "email": "delaney.mckalson@rpmliving.com",
+      "name": "",
+      "account": "RPM Living",
+      "date": "2026-12-21",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Reviews (Reputation)"
+    },
+    {
+      "visitor": "1286229",
+      "email": "fairviewheights@uptowncheapskate.com",
+      "name": "",
+      "account": "Uptown Cheapskate",
+      "date": "2026-12-21",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Social"
+    },
+    {
+      "visitor": "1317595",
+      "email": "edward.alvarez@scorevolunteer.org",
+      "name": "",
+      "account": "SCORE",
+      "date": "2026-12-21",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Social"
+    },
+    {
+      "visitor": "839596",
+      "email": "goldencrestdir@weidner.com",
+      "name": "",
+      "account": "Weidner",
+      "date": "2026-12-21",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Genius Social"
+    },
+    {
+      "visitor": "1296731",
+      "email": "delaney.mckalson@rpmliving.com",
+      "name": "",
+      "account": "RPM Living",
+      "date": "2026-12-21",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Genius Reviews"
+    },
+    {
+      "visitor": "1327446",
+      "email": "ksoloway@ffres.com",
+      "name": "",
+      "account": "Fairfield Residential",
+      "date": "2026-12-21",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Engagements"
+    },
     {
       "visitor": "1179072",
       "email": "sduhaime@orangetheoryfitness.ca",
@@ -23734,18 +23811,18 @@
   ],
   "level_counts": {
     "Administrator": 183,
-    "Manager": 1961,
+    "Manager": 1968,
     "User": 0
   },
   "level_counts_extra": {
     "Unknown": 2
   },
   "sla_counts": {
-    "green": 16,
+    "green": 23,
     "amber": 73,
     "red": 2057
   },
-  "total_interested": 2146,
+  "total_interested": 2153,
   "oldest_age": 352,
   "repeat_accounts": [
     [
@@ -23770,7 +23847,7 @@
     ],
     [
       "RPM Living",
-      43
+      45
     ],
     [
       "Cruise Planners | CP Elite",
@@ -23802,7 +23879,7 @@
     ],
     [
       "Fairfield Residential",
-      25
+      26
     ],
     [
       "Holiday Inn",
@@ -23833,11 +23910,11 @@
       19
     ],
     [
-      "Bryten Management",
-      17
+      "Weidner",
+      18
     ],
     [
-      "Weidner",
+      "Bryten Management",
       17
     ],
     [
@@ -23881,6 +23958,10 @@
       14
     ],
     [
+      "Grocery Outlet",
+      13
+    ],
+    [
       "Lightbridge Academy",
       13
     ],
@@ -23914,10 +23995,6 @@
     ],
     [
       "Orangetheory Fitness",
-      12
-    ],
-    [
-      "Grocery Outlet",
       12
     ],
     [
@@ -24057,6 +24134,10 @@
       7
     ],
     [
+      "Uptown Cheapskate",
+      6
+    ],
+    [
       "ServiceMaster Restore",
       6
     ],
@@ -24099,10 +24180,6 @@
     [
       "Lynd",
       6
-    ],
-    [
-      "Uptown Cheapskate",
-      5
     ],
     [
       "EverLine",
@@ -24327,6 +24404,10 @@
     [
       "Lakefield Veterinary Group",
       4
+    ],
+    [
+      "SCORE",
+      3
     ],
     [
       "Royal American Management",
@@ -24694,10 +24775,6 @@
     ],
     [
       "Byrider",
-      2
-    ],
-    [
-      "SCORE",
       2
     ],
     [
