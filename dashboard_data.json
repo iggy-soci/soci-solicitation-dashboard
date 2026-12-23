@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 01:59 UTC",
+  "generated_at": "2026-12-23 08:40 UTC",
   "areas": [
     {
       "name": "Reporting Suite",
@@ -60,8 +60,8 @@
     "Reviews (Reputation)": {
       "guide_id": "rWD9ymPqN237cB2qoFYy_xlxzes",
       "views_12mo": 0,
-      "responses_12mo": 296,
-      "interested": 296
+      "responses_12mo": 297,
+      "interested": 297
     },
     "Pages": {
       "guide_id": "YVLt4_RhtGetk67ELpMgfSCKUw0",
@@ -90,14 +90,14 @@
     "Genius Search": {
       "guide_id": "XCCXd_JVbuW1pkRKIHqF7fd6GEo",
       "views_12mo": 0,
-      "responses_12mo": 9,
-      "interested": 9
+      "responses_12mo": 10,
+      "interested": 10
     },
     "Genius Reviews": {
       "guide_id": "F11OvjUGYBIYfaucPWxJ887o804",
       "views_12mo": 0,
-      "responses_12mo": 451,
-      "interested": 451
+      "responses_12mo": 453,
+      "interested": 453
     },
     "Listings": {
       "guide_id": "jbgxmMUtN9G_4alojMhPxt254Pw",
@@ -120,11 +120,33 @@
     "Engagements": {
       "guide_id": "_7D7DtErXXUl_I2oBeIxoDvSDk8",
       "views_12mo": 0,
-      "responses_12mo": 261,
-      "interested": 261
+      "responses_12mo": 262,
+      "interested": 262
     }
   },
   "contacts": [
+    {
+      "visitor": "512366",
+      "email": "petbridge@pspfranchise.com",
+      "name": "",
+      "account": "Pet Supplies Plus",
+      "date": "2026-12-23",
+      "user_level": "Manager",
+      "age_days": 0,
+      "sla": "green",
+      "area": "Genius Reviews"
+    },
+    {
+      "visitor": "415626",
+      "email": "sharley@hoganre.com",
+      "name": "",
+      "account": "HomeSpring Residential Services",
+      "date": "2026-12-22",
+      "user_level": "Administrator",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Reviews (Reputation)"
+    },
     {
       "visitor": "1173725",
       "email": "blythe@groceryoutlet.com",
@@ -135,6 +157,39 @@
       "age_days": 1,
       "sla": "green",
       "area": "Genius Social"
+    },
+    {
+      "visitor": "397089",
+      "email": "SLmarshall2013+stephanie.marshall@gmail.com",
+      "name": "",
+      "account": "Liberty Tax",
+      "date": "2026-12-22",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Genius Search"
+    },
+    {
+      "visitor": "1264959",
+      "email": "mvargas@anterra.com",
+      "name": "",
+      "account": "Anterra",
+      "date": "2026-12-22",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Genius Reviews"
+    },
+    {
+      "visitor": "1167228",
+      "email": "preservewestcarrollmgr@willowbridgepc.com",
+      "name": "",
+      "account": "Willow Bridge Property Company ",
+      "date": "2026-12-22",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Engagements"
     },
     {
       "visitor": "1296731",
@@ -23810,24 +23865,24 @@
     }
   ],
   "level_counts": {
-    "Administrator": 183,
-    "Manager": 1968,
+    "Administrator": 184,
+    "Manager": 1972,
     "User": 0
   },
   "level_counts_extra": {
     "Unknown": 2
   },
   "sla_counts": {
-    "green": 21,
+    "green": 26,
     "amber": 72,
     "red": 2060
   },
-  "total_interested": 2153,
+  "total_interested": 2158,
   "oldest_age": 353,
   "repeat_accounts": [
     [
       "Willow Bridge Property Company ",
-      77
+      78
     ],
     [
       "Travel Leaders Group",
@@ -23863,7 +23918,7 @@
     ],
     [
       "Liberty Tax",
-      33
+      34
     ],
     [
       "Cruise Planners | CP Pro",
@@ -23903,7 +23958,7 @@
     ],
     [
       "Pet Supplies Plus",
-      20
+      21
     ],
     [
       "Sylvan Learning",
@@ -24002,6 +24057,10 @@
       12
     ],
     [
+      "Anterra",
+      11
+    ],
+    [
       "Kiddie Academy",
       11
     ],
@@ -24047,10 +24106,6 @@
     ],
     [
       "BrightStar Care ",
-      10
-    ],
-    [
-      "Anterra",
       10
     ],
     [
@@ -24576,6 +24631,10 @@
     [
       "CIP Communities",
       3
+    ],
+    [
+      "HomeSpring Residential Services",
+      2
     ],
     [
       "Port of Subs",
