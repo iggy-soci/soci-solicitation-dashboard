@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 01:46 UTC",
+  "generated_at": "2026-12-24 08:30 UTC",
   "areas": [
     {
       "name": "Reporting Suite",
@@ -84,8 +84,8 @@
     "Genius Social": {
       "guide_id": "zu1Vo9RS6s9O0bDjJWZ9UjgUyQk",
       "views_12mo": 0,
-      "responses_12mo": 189,
-      "interested": 189
+      "responses_12mo": 190,
+      "interested": 190
     },
     "Genius Search": {
       "guide_id": "XCCXd_JVbuW1pkRKIHqF7fd6GEo",
@@ -96,8 +96,8 @@
     "Genius Reviews": {
       "guide_id": "F11OvjUGYBIYfaucPWxJ887o804",
       "views_12mo": 0,
-      "responses_12mo": 453,
-      "interested": 453
+      "responses_12mo": 454,
+      "interested": 454
     },
     "Listings": {
       "guide_id": "jbgxmMUtN9G_4alojMhPxt254Pw",
@@ -125,6 +125,28 @@
     }
   },
   "contacts": [
+    {
+      "visitor": "1311206",
+      "email": "divyang.joshi@skyzone.com",
+      "name": "",
+      "account": "Sky Zone",
+      "date": "2026-12-23",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Genius Social"
+    },
+    {
+      "visitor": "997927",
+      "email": "sumaira.alwani@siennaliving.ca",
+      "name": "",
+      "account": "Sienna Senior Living",
+      "date": "2026-12-23",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Genius Reviews"
+    },
     {
       "visitor": "512366",
       "email": "petbridge@pspfranchise.com",
@@ -23866,18 +23888,18 @@
   ],
   "level_counts": {
     "Administrator": 184,
-    "Manager": 1972,
+    "Manager": 1974,
     "User": 0
   },
   "level_counts_extra": {
     "Unknown": 2
   },
   "sla_counts": {
-    "green": 23,
+    "green": 25,
     "amber": 67,
     "red": 2068
   },
-  "total_interested": 2158,
+  "total_interested": 2160,
   "oldest_age": 354,
   "repeat_accounts": [
     [
@@ -23921,12 +23943,12 @@
       34
     ],
     [
-      "Cruise Planners | CP Pro",
+      "Sky Zone",
       32
     ],
     [
-      "Sky Zone",
-      31
+      "Cruise Planners | CP Pro",
+      32
     ],
     [
       "Holiday Inn Express",
@@ -24461,6 +24483,10 @@
       4
     ],
     [
+      "Sienna Senior Living",
+      3
+    ],
+    [
       "SCORE",
       3
     ],
@@ -24770,10 +24796,6 @@
     ],
     [
       "Wedgewood Weddings & Events",
-      2
-    ],
-    [
-      "Sienna Senior Living",
       2
     ],
     [
