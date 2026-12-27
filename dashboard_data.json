@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 02:46 UTC",
+  "generated_at": "2026-12-27 09:57 UTC",
   "areas": [
     {
       "name": "Reporting Suite",
@@ -96,8 +96,8 @@
     "Genius Reviews": {
       "guide_id": "F11OvjUGYBIYfaucPWxJ887o804",
       "views_12mo": 0,
-      "responses_12mo": 454,
-      "interested": 454
+      "responses_12mo": 455,
+      "interested": 455
     },
     "Listings": {
       "guide_id": "jbgxmMUtN9G_4alojMhPxt254Pw",
@@ -120,11 +120,33 @@
     "Engagements": {
       "guide_id": "_7D7DtErXXUl_I2oBeIxoDvSDk8",
       "views_12mo": 0,
-      "responses_12mo": 262,
-      "interested": 262
+      "responses_12mo": 263,
+      "interested": 263
     }
   },
   "contacts": [
+    {
+      "visitor": "1297449",
+      "email": "sunni@scenthound.com",
+      "name": "",
+      "account": "Scenthound",
+      "date": "2026-12-26",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Genius Reviews"
+    },
+    {
+      "visitor": "1124454",
+      "email": "thesagefield@rpmliving.com",
+      "name": "",
+      "account": "RPM Living",
+      "date": "2026-12-26",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Engagements"
+    },
     {
       "visitor": "1311206",
       "email": "divyang.joshi@skyzone.com",
@@ -23888,18 +23910,18 @@
   ],
   "level_counts": {
     "Administrator": 184,
-    "Manager": 1974,
+    "Manager": 1976,
     "User": 0
   },
   "level_counts_extra": {
     "Unknown": 2
   },
   "sla_counts": {
-    "green": 15,
+    "green": 17,
     "amber": 70,
     "red": 2075
   },
-  "total_interested": 2160,
+  "total_interested": 2162,
   "oldest_age": 357,
   "repeat_accounts": [
     [
@@ -23924,7 +23946,7 @@
     ],
     [
       "RPM Living",
-      45
+      46
     ],
     [
       "Cruise Planners | CP Elite",
