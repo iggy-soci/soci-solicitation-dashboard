@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 09:31 UTC",
+  "generated_at": "2026-12-28 20:40 UTC",
   "areas": [
     {
       "name": "Reporting Suite",
@@ -8271,7 +8271,7 @@
       "name": "",
       "account": "Subway - North America",
       "date": "2026-09-21",
-      "user_level": "Manager",
+      "user_level": "Unknown",
       "age_days": 98,
       "sla": "red",
       "area": "Reviews (Reputation)"
@@ -9129,7 +9129,7 @@
       "name": "",
       "account": "Subway - North America",
       "date": "2026-09-14",
-      "user_level": "Manager",
+      "user_level": "Unknown",
       "age_days": 105,
       "sla": "red",
       "area": "Genius Reviews"
@@ -23921,11 +23921,11 @@
   ],
   "level_counts": {
     "Administrator": 184,
-    "Manager": 1977,
+    "Manager": 1975,
     "User": 0
   },
   "level_counts_extra": {
-    "Unknown": 2
+    "Unknown": 4
   },
   "sla_counts": {
     "green": 17,
