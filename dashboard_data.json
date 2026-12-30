@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 08:29 UTC",
+  "generated_at": "2026-12-30 16:27 UTC",
   "areas": [
     {
       "name": "Reporting Suite",
@@ -219,7 +219,7 @@
       "name": "",
       "account": "Kitchen Saver",
       "date": "2026-12-28",
-      "user_level": "Administrator",
+      "user_level": "Manager",
       "age_days": 2,
       "sla": "green",
       "area": "Reviews (Reputation)"
@@ -12152,7 +12152,7 @@
       "visitor": "746171",
       "email": "ClaremontLeasing2@PriceBrothersKC.com",
       "name": "",
-      "account": "Price Brothers",
+      "account": "Price Brothers ",
       "date": "2026-08-20",
       "user_level": "Manager",
       "age_days": 132,
@@ -24085,8 +24085,8 @@
     }
   ],
   "level_counts": {
-    "Administrator": 186,
-    "Manager": 1988,
+    "Administrator": 185,
+    "Manager": 1989,
     "User": 0
   },
   "level_counts_extra": {
