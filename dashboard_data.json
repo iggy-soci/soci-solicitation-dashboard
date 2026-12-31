@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 02:57 UTC",
+  "generated_at": "2026-12-31 10:30 UTC",
   "areas": [
     {
       "name": "Reporting Suite",
@@ -60,8 +60,8 @@
     "Reviews (Reputation)": {
       "guide_id": "rWD9ymPqN237cB2qoFYy_xlxzes",
       "views_12mo": 0,
-      "responses_12mo": 299,
-      "interested": 299
+      "responses_12mo": 300,
+      "interested": 300
     },
     "Pages": {
       "guide_id": "YVLt4_RhtGetk67ELpMgfSCKUw0",
@@ -78,8 +78,8 @@
     "Social": {
       "guide_id": "9rXIUYUOHKuy43Tu_rCLut1I9Zg",
       "views_12mo": 0,
-      "responses_12mo": 618,
-      "interested": 618
+      "responses_12mo": 619,
+      "interested": 619
     },
     "Genius Social": {
       "guide_id": "zu1Vo9RS6s9O0bDjJWZ9UjgUyQk",
@@ -96,8 +96,8 @@
     "Genius Reviews": {
       "guide_id": "F11OvjUGYBIYfaucPWxJ887o804",
       "views_12mo": 0,
-      "responses_12mo": 460,
-      "interested": 460
+      "responses_12mo": 461,
+      "interested": 461
     },
     "Listings": {
       "guide_id": "jbgxmMUtN9G_4alojMhPxt254Pw",
@@ -114,17 +114,83 @@
     "AskGenius": {
       "guide_id": "l-ZJYMIkDkhjpkwtywaE2SJFraU",
       "views_12mo": 0,
-      "responses_12mo": 192,
-      "interested": 192
+      "responses_12mo": 194,
+      "interested": 194
     },
     "Engagements": {
       "guide_id": "_7D7DtErXXUl_I2oBeIxoDvSDk8",
       "views_12mo": 0,
-      "responses_12mo": 266,
-      "interested": 266
+      "responses_12mo": 267,
+      "interested": 267
     }
   },
   "contacts": [
+    {
+      "visitor": "1067398",
+      "email": "srnpsalonsllc@gmail.com",
+      "name": "",
+      "account": "Sharkey's Cuts for Kids",
+      "date": "2026-12-31",
+      "user_level": "Manager",
+      "age_days": 0,
+      "sla": "green",
+      "area": "Reviews (Reputation)"
+    },
+    {
+      "visitor": "963964",
+      "email": "robert.trabosh@sandler.com",
+      "name": "",
+      "account": "Sandler Training",
+      "date": "2026-12-31",
+      "user_level": "Manager",
+      "age_days": 0,
+      "sla": "green",
+      "area": "Social"
+    },
+    {
+      "visitor": "1290812",
+      "email": "lakeridgegm@kidsunited.com",
+      "name": "",
+      "account": "KidsUnited USA",
+      "date": "2026-12-30",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Genius Reviews"
+    },
+    {
+      "visitor": "350624",
+      "email": "mike@baleo.us",
+      "name": "",
+      "account": "Anytime Fitness NA ",
+      "date": "2026-12-30",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "AskGenius"
+    },
+    {
+      "visitor": "989606",
+      "email": "sc.ops.wvpa@gmail.com",
+      "name": "",
+      "account": "Sport Clips",
+      "date": "2026-12-30",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "AskGenius"
+    },
+    {
+      "visitor": "1297033",
+      "email": "leasing@livethehuntingtonapartments.com",
+      "name": "",
+      "account": "Fairfield Residential",
+      "date": "2026-12-30",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Engagements"
+    },
     {
       "visitor": "839663",
       "email": "arezzodir@weidner.com",
@@ -24086,18 +24152,18 @@
   ],
   "level_counts": {
     "Administrator": 185,
-    "Manager": 1989,
+    "Manager": 1995,
     "User": 0
   },
   "level_counts_extra": {
     "Unknown": 4
   },
   "sla_counts": {
-    "green": 18,
+    "green": 24,
     "amber": 75,
     "red": 2085
   },
-  "total_interested": 2178,
+  "total_interested": 2184,
   "oldest_age": 361,
   "repeat_accounts": [
     [
@@ -24130,7 +24196,7 @@
     ],
     [
       "Anytime Fitness NA ",
-      38
+      39
     ],
     [
       "Berkshire Hathaway HomeServices",
@@ -24154,7 +24220,7 @@
     ],
     [
       "Fairfield Residential",
-      26
+      27
     ],
     [
       "Holiday Inn",
@@ -24317,6 +24383,10 @@
       11
     ],
     [
+      "Sport Clips",
+      10
+    ],
+    [
       "Scooter's Coffee, LLC",
       10
     ],
@@ -24331,6 +24401,10 @@
     [
       "BrightStar Care ",
       10
+    ],
+    [
+      "KidsUnited USA",
+      9
     ],
     [
       "Capital Square Living",
@@ -24349,10 +24423,6 @@
       9
     ],
     [
-      "Sport Clips",
-      9
-    ],
-    [
       "Urban Air - Unleashed Brands",
       9
     ],
@@ -24363,10 +24433,6 @@
     [
       "Forty Winks | The Pistol",
       9
-    ],
-    [
-      "KidsUnited USA",
-      8
     ],
     [
       "Jeremiah's Italian Ice",
@@ -24535,6 +24601,10 @@
     [
       "Guild Mortgage",
       5
+    ],
+    [
+      "Sharkey's Cuts for Kids",
+      4
     ],
     [
       "Aqua-Tots Swim Schools ",
@@ -24810,10 +24880,6 @@
     ],
     [
       "Ricky's All Day Grill",
-      3
-    ],
-    [
-      "Sharkey's Cuts for Kids",
       3
     ],
     [
