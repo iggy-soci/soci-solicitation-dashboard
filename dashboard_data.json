@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 10:30 UTC",
+  "generated_at": "2026-12-31 18:30 UTC",
   "areas": [
     {
       "name": "Reporting Suite",
@@ -14772,7 +14772,7 @@
       "name": "",
       "account": "Village Green Companies",
       "date": "2026-08-05",
-      "user_level": "Manager",
+      "user_level": "Unknown",
       "age_days": 148,
       "sla": "red",
       "area": "AskGenius"
@@ -24152,11 +24152,11 @@
   ],
   "level_counts": {
     "Administrator": 185,
-    "Manager": 1995,
+    "Manager": 1994,
     "User": 0
   },
   "level_counts_extra": {
-    "Unknown": 4
+    "Unknown": 5
   },
   "sla_counts": {
     "green": 24,
