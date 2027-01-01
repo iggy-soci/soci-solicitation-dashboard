@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 07:29 UTC",
+  "generated_at": "2027-01-01 15:59 UTC",
   "areas": [
     {
       "name": "Reporting Suite",
@@ -78,8 +78,8 @@
     "Social": {
       "guide_id": "9rXIUYUOHKuy43Tu_rCLut1I9Zg",
       "views_12mo": 0,
-      "responses_12mo": 619,
-      "interested": 619
+      "responses_12mo": 620,
+      "interested": 620
     },
     "Genius Social": {
       "guide_id": "zu1Vo9RS6s9O0bDjJWZ9UjgUyQk",
@@ -96,8 +96,8 @@
     "Genius Reviews": {
       "guide_id": "F11OvjUGYBIYfaucPWxJ887o804",
       "views_12mo": 0,
-      "responses_12mo": 461,
-      "interested": 461
+      "responses_12mo": 462,
+      "interested": 462
     },
     "Listings": {
       "guide_id": "jbgxmMUtN9G_4alojMhPxt254Pw",
@@ -137,6 +137,17 @@
       "area": "Reviews (Reputation)"
     },
     {
+      "visitor": "1316301",
+      "email": "Murali.Repakula@skyzone.com",
+      "name": "",
+      "account": "Sky Zone",
+      "date": "2026-12-31",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Social"
+    },
+    {
       "visitor": "963964",
       "email": "robert.trabosh@sandler.com",
       "name": "",
@@ -146,6 +157,17 @@
       "age_days": 1,
       "sla": "green",
       "area": "Social"
+    },
+    {
+      "visitor": "1312294",
+      "email": "snellvillega@pigtailsandcrewcuts.com",
+      "name": "",
+      "account": "Pigtails & Crewcuts",
+      "date": "2026-12-31",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Genius Reviews"
     },
     {
       "visitor": "1290812",
@@ -24152,18 +24174,18 @@
   ],
   "level_counts": {
     "Administrator": 185,
-    "Manager": 1994,
+    "Manager": 1996,
     "User": 0
   },
   "level_counts_extra": {
     "Unknown": 5
   },
   "sla_counts": {
-    "green": 24,
+    "green": 26,
     "amber": 73,
     "red": 2087
   },
-  "total_interested": 2184,
+  "total_interested": 2186,
   "oldest_age": 362,
   "repeat_accounts": [
     [
@@ -24208,7 +24230,7 @@
     ],
     [
       "Sky Zone",
-      32
+      33
     ],
     [
       "Cruise Planners | CP Pro",
