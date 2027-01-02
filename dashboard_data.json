@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02 02:50 UTC",
+  "generated_at": "2027-01-02 10:01 UTC",
   "areas": [
     {
       "name": "Reporting Suite",
@@ -78,8 +78,8 @@
     "Social": {
       "guide_id": "9rXIUYUOHKuy43Tu_rCLut1I9Zg",
       "views_12mo": 0,
-      "responses_12mo": 620,
-      "interested": 620
+      "responses_12mo": 621,
+      "interested": 621
     },
     "Genius Social": {
       "guide_id": "zu1Vo9RS6s9O0bDjJWZ9UjgUyQk",
@@ -125,6 +125,17 @@
     }
   },
   "contacts": [
+    {
+      "visitor": "1177014",
+      "email": "shaveta.sagar@celebreeschool.com",
+      "name": "",
+      "account": "Celebree School",
+      "date": "2027-01-01",
+      "user_level": "Manager",
+      "age_days": 1,
+      "sla": "green",
+      "area": "Social"
+    },
     {
       "visitor": "1067398",
       "email": "srnpsalonsllc@gmail.com",
@@ -24174,18 +24185,18 @@
   ],
   "level_counts": {
     "Administrator": 185,
-    "Manager": 1996,
+    "Manager": 1997,
     "User": 0
   },
   "level_counts_extra": {
     "Unknown": 5
   },
   "sla_counts": {
-    "green": 26,
+    "green": 27,
     "amber": 70,
     "red": 2090
   },
-  "total_interested": 2186,
+  "total_interested": 2187,
   "oldest_age": 363,
   "repeat_accounts": [
     [
@@ -24625,6 +24636,10 @@
       5
     ],
     [
+      "Celebree School",
+      4
+    ],
+    [
       "Sharkey's Cuts for Kids",
       4
     ],
@@ -24862,10 +24877,6 @@
     ],
     [
       "Benjamin Franklin Plumbing",
-      3
-    ],
-    [
-      "Celebree School",
       3
     ],
     [
